@@ -1,0 +1,25 @@
+{
+  "name": "@snap-tech/icons",
+  "version": "1.0.0-rc.1",
+  "description": "SVG icon registry and StIcon component for Angular",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmitriy-sokolov/snap-tech-icons.git"
+  },
+  "homepage": "https://github.com/dmitriy-sokolov/snap-tech-icons#readme",
+  "bugs": {
+    "url": "https://github.com/dmitriy-sokolov/snap-tech-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@angular/core": "^22.0.0",
+    "@angular/platform-browser": "^22.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}
